@@ -1,31 +1,46 @@
-# Minimum cloud logging: two tests with fixed plans
+# Minimum logging to prove a cloud attack: code, fixed test plans and results
 
-Fixed test plans and code for a cloud logging policy, the reads-only drop-list, on public AWS CloudTrail data. The notebooks download the data from its authors. No data is stored here.
+Code and results for the paper *Minimum Logging to Prove a Cloud Attack: Evidence Versus Storage*. The question: how much of a cloud audit log can be left out while the seven facts of an attack (what, who, where from, when, target, outcome, sign-in) can still be proven?
 
-## First test (plan fixed on 27 December 2026)
+The notebooks download the public data from its authors. No logs are stored here as data files. The saved notebook output shows small extracts.
 
-**Status: run. The target was met on one dataset and missed on the other.** The target was to keep 95% of the provable facts.
+## Main study
 
-| Data | Provable facts kept | Target met |
+| File | Content | In the paper |
 |---|---|---|
-| Ariel | 100% | yes |
-| ThreatDefence | 88% | **no** |
+| `main-study/main-experiment.ipynb` | Evidence, filters, deletion, cheapest policies, unseen attacks, robustness. With output | Tables 5, 6, 8 to 11 and 18; Figures 1 and 4 to 8 |
+| `main-study/extra-experiments.ipynb` | Language models as readers and labelers, an attacker who knows the policy, cost, simpler rules. With output | Tables 12, 14, 15 and 17; Figure 9; cost in Section 5.14 |
+| `main-study/cases.csv` | The 171 attack cases | Section 4.1 |
 
-On ThreatDefence, dropping the same number of records at random did no worse than the policy.
+The rows of Table 17 that involve the second human labeler come from a separate labeling sheet, which is not in this repository.
 
-| File | Content |
-|---|---|
-| `confirmatory-test-plan.pdf` | The plan: policy, data, cases, measures, decision rules |
-| `confirmatory-test.ipynb` | The code of the test, without results |
+## First fixed test (plan public on 27 December 2026, before the run)
 
-## Second test (plan fixed on 28 December 2026)
+The reads-only drop-list on two new AWS datasets. Target: keep 95% of the provable facts.
 
-**Status: plan fixed. The test has not been run yet.** It tests a repaired policy on new logs: flaws.cloud, BOTS v3, OTRF and flaws2.cloud.
+| Data | Facts kept | Target met |
+|---|---|---|
+| Ariel (10 laboratory attacks) | 100% | yes |
+| ThreatDefence (1 real intrusion, 22 episodes) | 88% | **no** |
 
-| File | Content |
-|---|---|
-| `second-test-plan.pdf` | The plan, version 1.0. Section 9 lists the changes made after the data check |
-| `data-check.ipynb` | Counts records and cases in the new logs. It scores no policy. It was run before the plan was fixed; shown here without output |
-| `second-test.ipynb` | The code of the test, without results |
+**Decision: partly confirmed.** On ThreatDefence, dropping the same number of records at random did no worse than the policy.
 
-Results will be added in a later commit, whatever they show.
+Files: `confirmatory-test-plan.pdf` (plan), `confirmatory-test.ipynb` (code as published before the run), `results/first-test-results.ipynb` (the same code with output). Paper: Table 13.
+
+## Second fixed test (plan public on 28 December 2026, before the run)
+
+A repaired drop-list, frozen before the attack and storing the first record of each kind, on flaws.cloud, BOTS v3, OTRF and flaws2.cloud.
+
+| Hypothesis | Result | Decision |
+|---|---|---|
+| H1 Safe | 99.67% of the facts kept in 4,928 cases (95% interval 99.61 to 99.73) | passed |
+| H2 Better than chance | random dropping kept 99.64% | undecided |
+| H3 Useful | stores 78.8% of ordinary records on average (flaws.cloud 98.7%, BOTS v3 58.9%; limit 80%) | passed |
+
+**Decision: not supported**, because the plan requires all three to pass.
+
+Files: `second-test-plan.pdf` (plan), `data-check.ipynb` (counts made before the plan was fixed), `second-test.ipynb` (code as published before the run), `results/second-test-results.ipynb` (the same code with output). Paper: Table 16.
+
+## How to run
+
+All notebooks were run on Kaggle with Python 3.13, pandas 2.3 and SciPy 1.16, with Internet on. Only the language models in `extra-experiments.ipynb` need a GPU; set `USE_GPU_PARTS = False` to skip them. The storage check on flaws.cloud in the main notebook uses the [Kaggle copy of the log](https://www.kaggle.com/datasets/nobukim/aws-cloudtrails-dataset-from-flaws-cloud), which must be added as input. The versions of the other data sources are fixed in the code.

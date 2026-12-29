@@ -1,0 +1,172 @@
+case,platform,origin,technique,episodes,records,actions
+stratus:01190e38,AWS,Invictus,,1,1,ConsoleLogin
+stratus:0362e208,AWS,Invictus,,1,1,PutBucketPolicy
+stratus:06a62bf9,AWS,Invictus,,1,1,ModifyDBSnapshotAttribute
+stratus:11a6ef34,AWS,Invictus,,1,10,"DescribeParameters, GetParameters"
+stratus:1222242e,AWS,Invictus,,1,1,AddPermission20150331v2
+stratus:1d949e3e,AWS,Invictus,,1,1,PutEventSelectors
+stratus:1e5be608,AWS,Invictus,,1,1,StopLogging
+stratus:20f9795b,AWS,Invictus,,1,1,DeleteFlowLogs
+stratus:2142a106,AWS,Invictus,,1,1,AuthorizeSecurityGroupIngress
+stratus:36659dd6,AWS,Invictus,,1,1,ModifySnapshotAttribute
+stratus:39f95f43,AWS,Invictus,,1,34,"AssumeRole, GetPasswordData"
+stratus:3a63b39c,AWS,Invictus,,1,1,SendCommand
+stratus:4990da05,AWS,Invictus,,1,1,PutBucketLifecycle
+stratus:561fe49b,AWS,Invictus,,1,21,"GetSecretValue, ListSecrets"
+stratus:61e3765a,AWS,Invictus,,1,1,CreateAccessKey
+stratus:6a7ec681,AWS,Invictus,,1,30,"DescribeInstanceInformation, GetCommandInvocation, SendCommand"
+stratus:717d4d39,AWS,Invictus,,1,1,StopLogging
+stratus:7d2a6913,AWS,Invictus,,1,6,"AssumeRole, LeaveOrganization"
+stratus:7e61c71f,AWS,Invictus,,1,1,UpdateFunctionCode20150331v2
+stratus:8f96a106,AWS,Invictus,,1,1,UpdateAssumeRolePolicy
+stratus:99607e74,AWS,Invictus,,1,1,DeleteTrail
+stratus:9cbca289,AWS,Invictus,,1,20,"AssumeRole, DescribeInstanceAttribute"
+stratus:9f92f988,AWS,Invictus,,1,2,"CreateLoginProfile, GetCallerIdentity"
+stratus:b47d6b97,AWS,Invictus,,1,1,ModifyImageAttribute
+stratus:bc31c885,AWS,Invictus,,1,5,"AssumeRole, RunInstances"
+stratus:d0fe321d,AWS,Invictus,,1,5,"AssumeRole, RunInstances"
+stratus:d42001c7,AWS,Invictus,,1,2,"CreateProfile, CreateTrustAnchor"
+stratus:e1bd4d05,AWS,Invictus,,1,3,"AttachUserPolicy, CreateAccessKey, CreateUser"
+stratus:e27c7b82,AWS,Invictus,,1,1,StopLogging
+bec:a.thulile 2021-04-16,Microsoft 365,Invictus,,1,6,"Add-MailboxPermission, New-InboxRule, Set-Mailbox"
+bec:gradya 2021-04-16,Microsoft 365,Invictus,,1,1,New-InboxRule
+bec:gradya 2021-06-15,Microsoft 365,Invictus,,1,1,Set-Mailbox
+bec:joey 2021-06-15,Microsoft 365,Invictus,,1,2,New-InboxRule
+bec:joey 2021-07-15,Microsoft 365,Invictus,,1,1,Set-Mailbox
+bec:joey 2021-07-19,Microsoft 365,Invictus,,1,1,Set-Mailbox
+T1078.004/aws_login_sfa,AWS,Splunk,T1078.004,1,1,ConsoleLogin
+T1078/aws_create_policy_version,AWS,Splunk,T1078,1,1,CreatePolicyVersion
+T1078/aws_createaccesskey,AWS,Splunk,T1078,28,54,CreateAccessKey
+T1078/aws_createloginprofile,AWS,Splunk,T1078,1,3,CreateLoginProfile
+T1078/aws_setdefaultpolicyversion,AWS,Splunk,T1078,3,4,SetDefaultPolicyVersion
+T1078/aws_updateloginprofile,AWS,Splunk,T1078,1,1,UpdateLoginProfile
+T1087.004/aws_invoke_model_access_denied,AWS,Splunk,T1087.004,1,1,InvokeModel
+T1110.001/aws_login_failure,AWS,Splunk,T1110.001,4,7,ConsoleLogin
+T1110.002/aws_rds_password_reset,AWS,Splunk,T1110.002,1,2,ModifyDBInstance
+T1110.003/aws_mulitple_failed_console_login,AWS,Splunk,T1110.003,1,31,ConsoleLogin
+T1110.003/aws_multiple_login_fail_per_user,AWS,Splunk,T1110.003,1,28,ConsoleLogin
+T1119/aws_exfil_datasync,AWS,Splunk,T1119,2,4,"CreateTask, JobCreated, PutBucketReplication"
+T1185/aws_concurrent_sessions_from_different_ips,AWS,Splunk,T1185,1,2,DescribeEventAggregates
+T1201/aws_password_policy,AWS,Splunk,T1201,2,7,"DeleteAccountPasswordPolicy, GetAccountPasswordPolicy, UpdateAccountPasswordPolicy"
+T1204/aws_updatelambdafunctioncode,AWS,Splunk,T1204,2,2,UpdateFunctionCode20150331v2
+T1485/aws_delete_knowledge_base,AWS,Splunk,T1485,1,1,DeleteKnowledgeBase
+T1486/aws_kms_key,AWS,Splunk,T1486,1,4,"CreateKey, PutKeyPolicy"
+T1486/s3_file_encryption,AWS,Splunk,T1486,1,2,CopyObject
+T1490/aws_bucket_version,AWS,Splunk,T1490,1,1,PutBucketVersioning
+T1530/aws_exfil_high_no_getobject,AWS,Splunk,T1530,1,100,GetObject
+T1530/aws_s3_public_bucket,AWS,Splunk,T1530,2,9,PutBucketAcl
+T1537/aws_ami_shared_public,AWS,Splunk,T1537,1,2,ModifyImageAttribute
+T1537/aws_snapshot_exfil,AWS,Splunk,T1537,3,9,"CreateSnapshot, ModifySnapshotAttribute"
+T1552/aws_getpassworddata,AWS,Splunk,T1552,1,60,GetPasswordData
+T1556.006/aws_new_mfa_method_registered_for_user,AWS,Splunk,T1556.006,1,2,CreateVirtualMFADevice
+T1562.007/aws_create_acl,AWS,Splunk,T1562.007,1,6,"CreateNetworkAcl, CreateNetworkAclEntry, ReplaceNetworkAclEntry"
+T1562.007/aws_delete_acl,AWS,Splunk,T1562.007,1,4,DeleteNetworkAclEntry
+T1562.008/aws_bedrock_delete_guardrails,AWS,Splunk,T1562.008,1,1,DeleteGuardrail
+T1562.008/aws_bedrock_delete_model_invocation_logging,AWS,Splunk,T1562.008,1,1,DeleteModelInvocationLoggingConfiguration
+T1562.008/aws_delete_security_services,AWS,Splunk,T1562.008,3,8,"DeleteDetector, DeleteIPSet, DeleteLogStream, DeleteRule, DeleteWebACL"
+T1562.008/delete_cloudwatch_log_group,AWS,Splunk,T1562.008,3,4,"DeleteLogGroup, DeleteTrail, StopLogging"
+T1562.008/put_bucketlifecycle,AWS,Splunk,T1562.008,4,5,PutBucketLifecycle
+T1562.008/update_cloudtrail,AWS,Splunk,T1562.008,1,1,UpdateTrail
+T1580/aws_bedrock_list_foundation_model_failures,AWS,Splunk,T1580,1,12,ListFoundationModels
+T1586.003/aws_console_login_multiple_ips,AWS,Splunk,T1586.003,1,5,ConsoleLogin
+T1621/aws_failed_mfa,AWS,Splunk,T1621,2,13,ConsoleLogin
+T1621/aws_mfa_disabled,AWS,Splunk,T1621,1,2,"DeactivateMFADevice, DeleteVirtualMFADevice"
+T1078/o365_multiple_appids_and_useragents_auth,Microsoft 365,Splunk,T1078,1,16,UserLoginFailed
+T1098.001/o365_service_principal_credentials,Microsoft 365,Splunk,T1098.001,1,3,"Update application, Update application – Certificates and secrets management, Update service principal"
+T1098.002/o365_full_access_as_app_permission_assigned,Microsoft 365,Splunk,T1098.002,1,2,"Update application, Update service principal"
+T1098.002/o365_mailbox_folder_read_granted,Microsoft 365,Splunk,T1098.002,4,11,"Add-MailboxFolderPermission, AddFolderPermissions, ModifyFolderPermissions, Set-MailboxFolderPermission"
+T1098.003/o365_admin_consent,Microsoft 365,Splunk,T1098.003,1,4,"Add app role assignment grant to user, Add app role assignment to service principal, Consent to application"
+T1098.003/o365_bypass_admin_consent,Microsoft 365,Splunk,T1098.003,1,1,Add app role assignment to service principal
+T1098.003/o365_grant_mail_read,Microsoft 365,Splunk,T1098.003,1,4,"Add application, Add service principal, Update application, Update service principal"
+T1098.003/o365_high_priv_role_assigned,Microsoft 365,Splunk,T1098.003,1,4,Add member to role
+T1098.003/o365_privileged_graph_perm_assigned,Microsoft 365,Splunk,T1098.003,1,2,"Update application, Update service principal"
+T1098.003/o365_spn_privesc,Microsoft 365,Splunk,T1098.003,1,1,Add app role assignment to service principal
+T1098.005/o365_register_new_mfa_method,Microsoft 365,Splunk,T1098.005,1,4,Update user
+T1098/o365_add_app_registration_owner,Microsoft 365,Splunk,T1098,1,1,Add owner to application
+T1110.001/o365_high_number_authentications_for_user,Microsoft 365,Splunk,T1110.001,1,20,UserLoginFailed
+T1110.003/o365_distributed_spray,Microsoft 365,Splunk,T1110.003,1,31,UserLoginFailed
+T1110.003/o365_multiple_users_from_ip,Microsoft 365,Splunk,T1110.003,1,28,UserLoginFailed
+T1110/azure_mfasweep_events,Microsoft 365,Splunk,T1110,1,8,UserLoginFailed
+T1110/o365_brute_force_login,Microsoft 365,Splunk,T1110,8,57,UserLoginFailed
+T1114/o365_export_pst_file,Microsoft 365,Splunk,T1114,1,10,"New-ComplianceSearchAction, SearchExportDownloaded, SearchExported"
+T1556/o365_disable_mfa,Microsoft 365,Splunk,T1556,1,1,Disable Strong Authentication
+T1114.002/o365_compliance_content_search_exported,Microsoft 365,Splunk,T1114.002,1,2,"New-ComplianceSearchAction, SearchExported"
+T1114.002/o365_compliance_content_search_started,Microsoft 365,Splunk,T1114.002,1,4,"New-ComplianceSearch, SearchCreated, SearchStarted, Start-ComplianceSearch"
+T1114.002/o365_inbox_shared_with_all_users,Microsoft 365,Splunk,T1114.002,2,5,ModifyFolderPermissions
+T1114.002/o365_multiple_mailboxes_accessed_via_api,Microsoft 365,Splunk,T1114.002,1,6,MailItemsAccessed
+T1114.002/o365_oauth_app_ews_mailbox_access,Microsoft 365,Splunk,T1114.002,7,10,MailItemsAccessed
+T1114.003/o365_email_forwarding_rule_created,Microsoft 365,Splunk,T1114.003,3,5,"New-InboxRule, UpdateInboxRules, set-InboxRule"
+T1114.003/o365_mailbox_forwarding_enabled,Microsoft 365,Splunk,T1114.003,2,16,Set-Mailbox
+T1114/o365_new_forwarding_mailflow_rule_created,Microsoft 365,Splunk,T1114,1,2,New-TransportRule
+T1114/o365_suspect_email_actions,Microsoft 365,Splunk,T1114,5,58,"HardDelete, MailItemsAccessed, MoveToDeletedItems, New-InboxRule, Send, SoftDelete"
+T1136.003/o365_add_service_principal,Microsoft 365,Splunk,T1136.003,3,4,Add service principal credentials
+T1136.003/o365_added_service_principal,Microsoft 365,Splunk,T1136.003,11,14,Add service principal
+T1136.003/o365_multiple_service_principals_created,Microsoft 365,Splunk,T1136.003,1,22,"Add application, Add service principal"
+T1136.003/o365_new_federated_domain,Microsoft 365,Splunk,T1136.003,1,1,Add-FederatedDomain
+T1136.003/o365_new_federated_domain_added,Microsoft 365,Splunk,T1136.003,1,1,Add unverified domain
+T1136.003/o365_new_federation,Microsoft 365,Splunk,T1136.003,4,7,Add app role assignment grant to user
+T1185/o365_concurrent_sessions_from_different_ips,Microsoft 365,Splunk,T1185,1,9,"MailItemsAccessed, UserLoggedIn, UserLoginFailed"
+T1213.002/o365_sus_sharepoint_search,Microsoft 365,Splunk,T1213.002,6,18,"SearchQueryInitiatedExchange, SearchQueryInitiatedSharePoint, SearchQueryPerformed"
+T1528/o365_user_consent_blocked,Microsoft 365,Splunk,T1528,1,2,Consent to application
+T1528/o365_user_consent_declined,Microsoft 365,Splunk,T1528,1,1,UserLoginFailed
+T1528/o365_user_consent_file_permissions,Microsoft 365,Splunk,T1528,1,1,Consent to application
+T1528/o365_user_consent_mail_permissions,Microsoft 365,Splunk,T1528,1,1,Consent to application
+T1556/o365_sso_logon_errors,Microsoft 365,Splunk,T1556,6,11,UserLoginFailed
+T1562.007/o365_bypass_mfa_via_trusted_ip,Microsoft 365,Splunk,T1562.007,2,7,Set Company Information
+T1562.008/o365_advanced_audit_disabled,Microsoft 365,Splunk,T1562.008,1,12,Change user license
+T1562/o365_disable_blockconsent_for_riskapps,Microsoft 365,Splunk,T1562,1,2,"Update authorization policy, Update company settings"
+T1564.008/o365,Microsoft 365,Splunk,T1564.008,1,1,New-InboxRule
+T1567/o365_sus_file_activity,Microsoft 365,Splunk,T1567,2,188,"FileAccessed, FileDownloaded, FileSyncDownloadedFull"
+T1621/o365_multiple_failed_mfa_requests,Microsoft 365,Splunk,T1621,2,36,UserLoginFailed
+T1078.004/azure_ad_service_principal_authentication,Entra ID,Splunk,T1078.004,1,43,Sign-in activity
+T1078.004/azure_automation_runbook,Entra ID,Splunk,T1078.004,1,6,"Microsoft.Automation/automationAccounts/runbooks/draft/write, Microsoft.Automation/automationAccounts/runbooks/write"
+T1078.004/azure_runbook_webhook,Entra ID,Splunk,T1078.004,1,4,"Microsoft.Automation/automationAccounts/webhooks/action, Microsoft.Automation/automationAccounts/webhooks/write"
+T1078.004/azuread,Entra ID,Splunk,T1078.004,1,2,Sign-in activity
+T1078.004/azuread_pws,Entra ID,Splunk,T1078.004,1,5,Sign-in activity
+T1078/azure_ad_multiple_appids_and_useragents_auth,Entra ID,Splunk,T1078,1,10,Sign-in activity
+T1087.004/azurehound,Entra ID,Splunk,T1087.004,1,12,Graph GET
+T1098.001/azure_ad_federated_identity_credential,Entra ID,Splunk,T1098.001,1,1,Update service principal
+T1098.001/azure_ad_service_principal_credentials,Entra ID,Splunk,T1098.001,1,1,Update application – Certificates and secrets management
+T1098.003/azure_ad_admin_consent,Entra ID,Splunk,T1098.003,1,7,"Add app role assignment grant to user, Add app role assignment to service principal, Add application, Add service principal, Consent to application, Update application, Update service principal"
+T1098.003/azure_ad_assign_global_administrator,Entra ID,Splunk,T1098.003,1,16,Add member to role
+T1098.003/azure_ad_assign_privileged_role,Entra ID,Splunk,T1098.003,1,1,Add member to role
+T1098.003/azure_ad_bypass_admin_consent,Entra ID,Splunk,T1098.003,1,1,Add app role assignment to service principal
+T1098.003/azure_ad_pim_role_activated,Entra ID,Splunk,T1098.003,1,6,"Add eligible member to role, Add eligible member to role in PIM completed (timebound), Add eligible member to role in PIM requested (timebound), Add member to role, Add member to role completed (PIM activation), Add member to role requested (PIM activation)"
+T1098.003/azure_ad_privileged_graph_perm_assigned,Entra ID,Splunk,T1098.003,1,2,"Update application, Update service principal"
+T1098.003/azure_ad_privileged_role_serviceprincipal,Entra ID,Splunk,T1098.003,1,7,"Add eligible member to role, Add eligible member to role in PIM completed (permanent), Add eligible member to role in PIM requested (permanent), Add member to role, Add member to role outside of PIM (permanent)"
+T1098.003/azure_ad_spn_privesc,Entra ID,Splunk,T1098.003,1,1,Add app role assignment to service principal
+T1098.005/azure_ad_register_new_mfa_method,Entra ID,Splunk,T1098.005,1,5,"Update user, User registered security info, User started security info registration"
+T1098.005/azure_ad_suspicious_device_registration,Entra ID,Splunk,T1098.005,2,4,Register device
+T1098/azure_ad_add_serviceprincipal_owner,Entra ID,Splunk,T1098,1,22,Add owner to application
+T1098/azure_ad_enable_and_reset,Entra ID,Splunk,T1098,1,3,"Enable account, Reset password (by admin)"
+T1098/azure_ad_guest_user_type_changed_to_member,Entra ID,Splunk,T1098,1,1,Update user
+T1098/azure_ad_set_immutableid,Entra ID,Splunk,T1098,1,1,Update user
+T1110.001/azure_ad_high_number_of_failed_authentications_for_user,Entra ID,Splunk,T1110.001,1,30,Sign-in activity
+T1110.001/azure_ad_successful_authentication_from_different_ips,Entra ID,Splunk,T1110.001,1,12,Sign-in activity
+T1110.003/azure_ad_distributed_spray,Entra ID,Splunk,T1110.003,1,31,Sign-in activity
+T1110.003/password_spraying_azuread,Entra ID,Splunk,T1110.003,1,31,Sign-in activity
+T1136.003/azure_ad_add_service_principal,Entra ID,Splunk,T1136.003,1,5,Add service principal
+T1136.003/azure_ad_external_guest_user_invited,Entra ID,Splunk,T1136.003,1,1,Invite external user
+T1136.003/azure_ad_multiple_service_principals_created,Entra ID,Splunk,T1136.003,1,22,"Add application, Add service principal"
+T1136.003/azure_automation_account,Entra ID,Splunk,T1136.003,1,7,"Microsoft.Automation/automationAccounts/runbooks/write, Microsoft.Automation/automationAccounts/write"
+T1185/azure_ad_concurrent_sessions_from_different_ips,Entra ID,Splunk,T1185,1,22,Sign-in activity
+T1484.002/new_federated_domain,Entra ID,Splunk,T1484.002,1,2,"Add unverified domain, Set domain authentication"
+T1528/azure_ad_user_consent_blocked,Entra ID,Splunk,T1528,1,1,Consent to application
+T1528/azure_ad_user_consent_declined,Entra ID,Splunk,T1528,1,11,Sign-in activity
+T1528/azure_ad_user_consent_granted,Entra ID,Splunk,T1528,1,4,"Add app role assignment grant to user, Add delegated permission grant, Add service principal, Consent to application"
+T1528/device_code_authentication,Entra ID,Splunk,T1528,1,16,Sign-in activity
+T1556.006/azure_ad_new_mfa_method_registered_for_user,Entra ID,Splunk,T1556.006,1,2,User registered security info
+T1556.006/azure_ad_temporary_access_pass,Entra ID,Splunk,T1556.006,1,1,Create Temporary Access Pass method for user
+T1556/azuread,Entra ID,Splunk,T1556,1,1,Disable Strong Authentication
+T1562/azuread_disable_blockconsent_for_riskapps,Entra ID,Splunk,T1562,1,2,"Update authorization policy, Update company settings"
+T1621/azure_ad_multiple_denied_mfa_requests,Entra ID,Splunk,T1621,1,7,Sign-in activity
+T1621/azuread,Entra ID,Splunk,T1621,1,2,Sign-in activity
+T1621/multiple_failed_mfa_requests,Entra ID,Splunk,T1621,1,17,Sign-in activity
+T1046/kubernetes_scanning,Kubernetes,Splunk,T1046,3,7,get url
+T1053.007/kubernetes_audit_cron_job_creation,Kubernetes,Splunk,T1053.007,1,1,create cronjobs
+T1204/kube_audit_create_node_port_service,Kubernetes,Splunk,T1204,1,1,create services
+T1204/kubernetes_audit_daemonset_created,Kubernetes,Splunk,T1204,1,1,create daemonsets
+T1204/kubernetes_privileged_pod,Kubernetes,Splunk,T1204,1,1,create pods
+T1204/kubernetes_unauthorized_access,Kubernetes,Splunk,T1204,1,1,create jobs
+T1526/kubernetes_audit_pull_image,Kubernetes,Splunk,T1526,1,1,create events
+T1552.007/kube_audit_get_secret,Kubernetes,Splunk,T1552.007,1,1,get secrets
