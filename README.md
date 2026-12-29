@@ -1,6 +1,6 @@
 # Minimum logging to prove a cloud attack: code, fixed test plans and results
 
-Code and results for the paper *Minimum Logging to Prove a Cloud Attack: Evidence Versus Storage*. The question: how much of a cloud audit log can be left out while the seven facts of an attack (what, who, where from, when, target, outcome, sign-in) can still be proven?
+Code and results for the paper *Minimum Logging to Prove a Cloud Attack: Provable Evidence Versus Storage Cost*. The question: how much of a cloud audit log can be left out while the seven facts of an attack (what, who, where from, when, target, outcome, sign-in) can still be proven?
 
 The notebooks download the public data from its authors. No logs are stored here as data files. The saved notebook output shows small extracts.
 
